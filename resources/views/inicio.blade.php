@@ -6,7 +6,7 @@
 
 <section>
 
-    <h1>{{ $nombre }}</h1>
+    <h1>{{ $nombre }} - Versión Mejorada</h1>
 
     <p>{{ $carrera }}</p>
 
