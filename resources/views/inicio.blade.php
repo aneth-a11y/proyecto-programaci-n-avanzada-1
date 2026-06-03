@@ -15,6 +15,7 @@
     <p>
         Proyecto Laravel {{ $año }}
     </p>
+    <p>Proyecto actualizado con Git.</p>
 
 </section>
 
