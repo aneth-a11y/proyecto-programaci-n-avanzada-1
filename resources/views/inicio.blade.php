@@ -1,0 +1,21 @@
+@extends('layouts.app')
+
+@section('title', 'Inicio')
+
+@section('content')
+
+<section>
+
+    <h1>{{ $nombre }}</h1>
+
+    <p>{{ $carrera }}</p>
+
+    <p>{{ $semestre }}</p>
+
+    <p>
+        Proyecto Laravel {{ $año }}
+    </p>
+
+</section>
+
+@endsection
