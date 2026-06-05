@@ -16,6 +16,9 @@
         Proyecto Laravel {{ $año }}
     </p>
     <p>Proyecto actualizado con Git.</p>
+    
+    <h2>Bienvenido a mi perfil universitario</h2>
+    <p>Proyecto desarrollado para Programación Avanzada.</p>
 
 </section>
 
