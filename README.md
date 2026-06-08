@@ -90,3 +90,4 @@ en la Universidad Privada San Francisco de Asís.
 **[Aneth Pamela Arcani Baldivieso]**  
 Estudiante de Ingeniería de Sistemas — USFA  
 GitHub: [aneth-a11y](https://github.com/aneth-a11y)
+## Cambios realizados en la rama desarrollo
