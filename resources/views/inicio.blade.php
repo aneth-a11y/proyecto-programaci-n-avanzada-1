@@ -5,14 +5,16 @@
 @section('content')
 
 <section>
-
+    //Información principal del estudiante
     <h1>{{ $nombre }} - Versión Mejorada</h1>
-
+ 
+    //Datos académicos 
     <p>{{ $carrera }}</p>
 
     <p>{{ $semestre }}</p>
 
     <p>
+        //Información del proyecto
         Proyecto Laravel {{ $año }}
     </p>
     <p>Proyecto actualizado con Git.</p>

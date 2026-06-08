@@ -7,6 +7,7 @@ use App\Models\Materia;
 
 class PaginaController extends Controller
 {
+    /*Muestra la página principal con información personal.*/
     public function inicio()
     {
         return view('inicio', [
@@ -17,6 +18,7 @@ class PaginaController extends Controller
         ]);
     }
 
+    /*Muestra información académica y habilidades.*/
     public function sobreMi()
     {
         $habilidades = [
@@ -35,7 +37,7 @@ class PaginaController extends Controller
             'habilidades' => $habilidades,
         ]);
     }
-
+    /*Obtiene las materias registradas y calcula estadísticas.*/
     public function materias()
 {
     $materias = Materia::all();
@@ -51,10 +53,13 @@ class PaginaController extends Controller
 
     return view('materias', compact('materias', 'promedio', 'aprobadas'));
 }
+    
+    /*Muestra el formulario de contacto.*/
     public function contacto()
     {
         return view('contacto');
     }
+     /*Valida y procesa los datos enviados desde el formulario.*/
     public function procesarContacto(Request $request)
 {
     $validated = $request->validate([

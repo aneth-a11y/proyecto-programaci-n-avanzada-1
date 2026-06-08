@@ -6,9 +6,11 @@ use Illuminate\Http\Request;
 
 class ProductoController extends Controller
 {
+    /*Muestra el listado de productos y calcula su precio promedio.*/
     public function index()
     {
         // Array de productos
+        // Catálogo de productos disponible
         $productos = [
             [
                 'nombre' => 'Laptop HP',
@@ -40,10 +42,12 @@ class ProductoController extends Controller
         // Calcular promedio
         $suma = 0;
 
+        // Recorrer todos los productos y sumar sus precios
         foreach ($productos as $producto) {
             $suma += $producto['precio'];
         }
 
+        // Calcular el precio promedio de los productos
         $precioPromedio = $suma / count($productos);
 
         // Enviar datos a la vista

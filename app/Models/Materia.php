@@ -4,6 +4,8 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
+//  Modelo que representa una materia académica.
+//Incluye métodos para evaluar el rendimiento del estudiante.
 class Materia extends Model
 {
     protected $fillable = [
@@ -18,11 +20,13 @@ class Materia extends Model
     public function getCreditos(): int { return $this->creditos; }
     public function getNota(): float { return $this->nota_obtenida; }
 
+    //Determina si la materia fue aprobada
     public function estaAprobada(): bool
     {
         return $this->nota_obtenida >= 51;
     }
 
+    //Devuelve una descripción textual del rendimiento
     public function getEstado(): string
     {
         if ($this->nota_obtenida >= 86) return 'Excelente';
@@ -31,6 +35,7 @@ class Materia extends Model
         return 'Reprobado';
     }
 
+    //Obtiene el color asociado al estado académico
     public function getColorEstado(): string
     {
         return match (true) {
